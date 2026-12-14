@@ -14,6 +14,15 @@ python3 -m http.server 8765
 
 Then open http://localhost:8765. There's no hot reload, so refresh after a change (Cmd+Shift+R if images or styles look stale).
 
+## Files
+
+- `index.html`, `styles.css`: the page and its styles
+- `app.js`: the carousels, focus panel and routing
+- `shelf.js`: the line-drawn bookshelf
+- `content.js`: all copy and project data
+- `assets/`: project images, one folder per project
+- `vendor/`: the third-party Hairline kernel and its licence
+
 ## Editing content
 
 All copy and project data live in `content.js`. The markup and scripts read from it, so content changes never touch `index.html` or `app.js`.
@@ -39,6 +48,19 @@ Each project accepts:
 
 - `develop` is the default branch. Open pull requests against it.
 - `main` is what goes live. A required check fails on `main` while `content.js` still has `sample: true`.
+
+## Checks
+
+There are no tests or linters. The only automated check is `.github/workflows/content.yml`, which runs on `main` and pull requests to `main` and fails while `sample` is `true`.
+
+## Deployment
+
+There is no deploy config in the repository. The `main` branch is the one that goes live.
+
+## More docs
+
+- [DESIGN.md](DESIGN.md): the design system
+- [CLAUDE.md](CLAUDE.md): working notes for coding assistants
 
 ## Credits
 
