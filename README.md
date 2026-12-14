@@ -59,7 +59,7 @@ There is no deploy config in the repository. The `main` branch is the one that g
 
 ## More docs
 
-- [DESIGN.md](DESIGN.md): the design system
+- [DESIGN.md](DESIGN.md): the design brief
 - [CLAUDE.md](CLAUDE.md): working notes for coding assistants
 
 ## Credits
